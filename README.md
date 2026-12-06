@@ -31,7 +31,7 @@ Estou sempre estudando, praticando e desenvolvendo novos projetos para aprimorar
 
 ##  Acesse meu portfólio
 
-[Visualizar portfólio online](https://brunalopes0.github.io/Portif-lio/)
+[Visualizar portfólio online](https://brunalopes0.github.io/Portifolio/)
 
 ##  Contato
 
